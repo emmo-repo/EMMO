@@ -140,7 +140,7 @@ Please create an issue if you have a public domain ontology that you think shoul
 | [General Process Ontology (GPO)](https://github.com/General-Process-Ontology/ontology)                                    | https://gpo.ontology.link/                                        |
 | [Magnetic Materials Ontology (MagMO)](https://emmo-repo.github.io/domain-magnetic-materials)                              | https://w3id.org/emmo/domain/magnetic-materials#                  |
 | [Manufacturing domain ontology (MaDO)](https://github.com/emmo-repo/domain-manufacturing)                                 | https://w3id.org/emmo/domain/manufacturing#                       |
-| [Microstructure Domain Ontology (MDO)](https://github.com/emmo-repo/domain-microstructure)                                | https://w3id.org/emmo/domain/microstructure#                      |
+| [Microstructure Domain Ontology (MICRO)](https://github.com/emmo-repo/domain-microstructure)                              | https://w3id.org/emmo/domain/microstructure#                      |
 | [Nanoindentation Ontology](https://github.com/emmo-repo/domain-nanoindentation)                                           | https://w3id.org/emmo/domain/nanoindentation#                     |
 | [Nuclear Energy Ontology (NEO)](https://github.com/emmo-repo/domain-neo)                                                  | https://w3id.org/emmo/domain/neo#                                 |
 | [Ontology for the Battery Value Chain (BVC)](https://github.com/Battery-Value-Chain-Ontology/ontology)                    | https://bvco.ontology.link/                                       |
