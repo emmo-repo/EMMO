@@ -123,8 +123,12 @@ with onto:
 
         print(Z, symbol, name, mass)
 
-        AtomClass = types.new_class(name.capitalize() + 'Atom', (onto.Atom, ))
-        AtomClass.elucidation.append(en('Atom subclass for %s.' % name.lower()))
+        AtomClass = types.new_class(
+            name.capitalize() + 'Atom', (onto.AtomByAtomicNumber, )
+        )
+        AtomClass.elucidation.append(
+            en('Atom subclass for %s.' % name.lower())
+        )
         AtomClass.is_a.append(hasAtomicNumber.value(Z))
         AtomClass.is_a.append(hasIUPAC2016AtomicMass.value(float(mass)))
 
@@ -132,7 +136,9 @@ with onto:
             name.capitalize() + 'Symbol', (onto.ChemicalElement, )
         )
         Element.is_a.append(onto.symbolValue.value(symbol))
-        Element.elucidation.append(en(f'The symbol that stands for the {name.lower()} atom.'))
+        Element.elucidation.append(
+            en(f'The symbol that stands for the {name.lower()} atom.')
+        )
         Element.is_a.append(isChemicalSymbolFor.some(AtomClass))
         elements.append((Element, symbol, name))
 

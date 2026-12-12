@@ -143,7 +143,6 @@ subst:alloy1 a emmo:Substance ;
 #    Classes
 #################################################################
 
-
 ###  https://w3id.org/emmo#EMMO_0eabfde6_c6c5_4b1f_bf10_e4e0e06e9b2e
 :EMMO_0eabfde6_c6c5_4b1f_bf10_e4e0e06e9b2e rdf:type owl:Class ;
                                            rdfs:subClassOf :EMMO_7efd64d1_05a1_49cd_a7f0_783ca050d4f3 ,
@@ -178,6 +177,13 @@ subst:alloy1 a emmo:Substance ;
                                            :elucidation "A language construct that represents the fraction or amount of a single constituent of a substance."@en .
 
 
+###  https://w3id.org/emmo#EMMO_2073b755_e816_4e52_8c42_748682ca2f3e
+:EMMO_2073b755_e816_4e52_8c42_748682ca2f3e rdf:type owl:Class ;
+                                           rdfs:subClassOf :EMMO_2fd3f574_5e93_47fe_afca_ed80b0a21ab4 ;
+                                           skos:prefLabel "AtomByCharge"@en ;
+                                           :elucidation "Categorisation of atoms according to their charge."@en .
+
+
 ###  https://w3id.org/emmo#EMMO_21205421_5783_4d3e_81e5_10c5d894a88a
 :EMMO_21205421_5783_4d3e_81e5_10c5d894a88a rdfs:comment """Molecular entity is used as a general term for singular entities, irrespective of their nature, while chemical species stands for sets or ensembles of molecular entities.
 
@@ -195,7 +201,7 @@ Note that the name of a compound may refer to the respective molecular entity or
 
 ###  https://w3id.org/emmo#EMMO_2fd3f574_5e93_47fe_afca_ed80b0a21ab4
 :EMMO_2fd3f574_5e93_47fe_afca_ed80b0a21ab4 rdf:type owl:Class ;
-                                           rdfs:subClassOf :EMMO_eb77076b_a104_42ac_a065_798b2d2809ad ;
+                                           rdfs:subClassOf :EMMO_162ecc2d_c0ff_46bf_9c6d_f536e7e08cdb ;
                                            rdfs:comment "A standalone atom can be bonded with other atoms by intermolecular forces (i.e. dipole–dipole, London dispersion force, hydrogen bonding), since this bonds does not involve electron sharing."@en ;
                                            skos:prefLabel "StandaloneAtom"@en ;
                                            :OWLRL2DLAxioms "DisjointUnionOf: NeutralAtom, IonAtom" ;
@@ -225,10 +231,12 @@ Note that the name of a compound may refer to the respective molecular entity or
 
 ###  https://w3id.org/emmo#EMMO_4588526f_8553_4f4d_aa73_a483e88d599b
 :EMMO_4588526f_8553_4f4d_aa73_a483e88d599b rdf:type owl:Class ;
-                                           rdfs:subClassOf :EMMO_2fd3f574_5e93_47fe_afca_ed80b0a21ab4 ;
+                                           rdfs:subClassOf :EMMO_2073b755_e816_4e52_8c42_748682ca2f3e ;
                                            owl:disjointWith :EMMO_db03061b_db31_4132_a47a_6a634846578b ;
+                                           rdfs:seeAlso "https://goldbook.iupac.org/terms/view/A00493" ;
                                            skos:prefLabel "NeutralAtom"@en ;
-                                           :elucidation "A standalone atom that has no net charge."@en .
+                                           :elucidation "A standalone atom that has no net charge."@en ;
+                                           :note "According to IUPAC Goldbook consists an atom of a nucleus of a positive charge Z and Z electrons. This corresponds to a neutral atom in EMMO."@en .
 
 
 ###  https://w3id.org/emmo#EMMO_47338839_6cca_4a8e_b565_3c4d5517e2c0
@@ -312,7 +320,7 @@ This qualifies a chemical element as a name and not a matter obejct that can sta
 
 ###  https://w3id.org/emmo#EMMO_8303a247_f9d9_4616_bdcd_f5cbd7b298e3
 :EMMO_8303a247_f9d9_4616_bdcd_f5cbd7b298e3 rdf:type owl:Class ;
-                                           rdfs:subClassOf :EMMO_eb77076b_a104_42ac_a065_798b2d2809ad ;
+                                           rdfs:subClassOf :EMMO_162ecc2d_c0ff_46bf_9c6d_f536e7e08cdb ;
                                            rdfs:comment """A real bond between atoms is always something hybrid between covalent, metallic and ionic.
 
 In general, metallic and ionic bonds have atoms sharing electrons."""@en ,
@@ -374,7 +382,6 @@ In general, metallic and ionic bonds have atoms sharing electrons."""@en ,
                                            :elucidation "A graphical representation of a molecular structure showing the relative position in space of the atomic constituents and their bonds." .
 
 
-
 ###  https://w3id.org/emmo#EMMO_abf7efbe_6b04_41b8_8326_4dd0f6be753e
 :EMMO_abf7efbe_6b04_41b8_8326_4dd0f6be753e rdf:type owl:Class ;
                                            rdfs:subClassOf :EMMO_d8d2144e_5c8d_455d_a643_5caf4d8d9df8 ;
@@ -399,6 +406,13 @@ In general, metallic and ionic bonds have atoms sharing electrons."""@en ,
                                            rdfs:subClassOf :EMMO_9236d0aa_cb39_43a1_bbdd_6a2a714951c8 ;
                                            skos:example "An expression that provides information about the element types that constiture a molecule or a molecular substance and their number, together with simple information about the connectivity of its groups by using parenthesis or by goruping element names according to its molecular structure." ;
                                            skos:prefLabel "CondensedFormula"@en .
+
+
+###  https://w3id.org/emmo#EMMO_c3526e2b_ffa2_49b4_8b0f_ea1e8eb923d3
+:EMMO_c3526e2b_ffa2_49b4_8b0f_ea1e8eb923d3 rdf:type owl:Class ;
+                                           rdfs:subClassOf :EMMO_2fd3f574_5e93_47fe_afca_ed80b0a21ab4 ;
+                                           skos:prefLabel "AtomByExitationState"@en ;
+                                           :elucidation "Categorisation of atoms according to their exitation state."@en .
 
 
 ###  https://w3id.org/emmo#EMMO_cbcf8fe6_6da6_49e0_ab4d_00f737ea9689
@@ -457,7 +471,7 @@ Chemical species is the macroscopic equivalent of molecular entity and refers to
 
 ###  https://w3id.org/emmo#EMMO_db03061b_db31_4132_a47a_6a634846578b
 :EMMO_db03061b_db31_4132_a47a_6a634846578b rdf:type owl:Class ;
-                                           rdfs:subClassOf :EMMO_2fd3f574_5e93_47fe_afca_ed80b0a21ab4 ;
+                                           rdfs:subClassOf :EMMO_2073b755_e816_4e52_8c42_748682ca2f3e ;
                                            rdfs:comment "The ion_atom is the basic part of a pure ionic bonded compound i.e. without eclectron sharing,"@en ;
                                            skos:prefLabel "IonAtom"@en ;
                                            :elucidation "A standalone atom with an unbalanced number of electrons with respect to its atomic number."@en .
