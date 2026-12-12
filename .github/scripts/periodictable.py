@@ -121,6 +121,10 @@ with onto:
         if not name:
             continue  # skip Z=0
 
+        # Workaround for wrong spelling of Darmstadtium in ASE
+        if Z == 110:
+            name = "Darmstadtium"
+
         print(Z, symbol, name, mass)
 
         AtomClass = types.new_class(
