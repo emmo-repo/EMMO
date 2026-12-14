@@ -185,7 +185,7 @@ subst:alloy1 a emmo:Substance ;
 
 
 ###  https://w3id.org/emmo#EMMO_21205421_5783_4d3e_81e5_10c5d894a88a
-:EMMO_21205421_5783_4d3e_81e5_10c5d894a88a rdfs:comment """Molecular entity is used as a general term for singular entities, irrespective of their nature, while chemical species stands for sets or ensembles of molecular entities.
+:EMMO_21205421_5783_4d3e_81e5_10c5d894a88a :note """Molecular entity is used as a general term for singular entities, irrespective of their nature, while chemical species stands for sets or ensembles of molecular entities.
 
 Note that the name of a compound may refer to the respective molecular entity or to the chemical species,""" ;
                                            skos:example "Hydrogen molecule is an adequate definition of a certain molecular entity for some purposes, whereas for others it is necessary to distinguish the electronic state and/or vibrational state and/or nuclear spin, etc. of the hydrogen molecule." ,
@@ -202,7 +202,7 @@ Note that the name of a compound may refer to the respective molecular entity or
 ###  https://w3id.org/emmo#EMMO_2fd3f574_5e93_47fe_afca_ed80b0a21ab4
 :EMMO_2fd3f574_5e93_47fe_afca_ed80b0a21ab4 rdf:type owl:Class ;
                                            rdfs:subClassOf :EMMO_162ecc2d_c0ff_46bf_9c6d_f536e7e08cdb ;
-                                           emmo:note "A standalone atom can be bonded to other atoms by intermolecular forces (i.e. dipole–dipole, London dispersion force, hydrogen bonding), since these bonds do not involve electron sharing."@en ;
+                                           :note "A standalone atom can be bonded to other atoms by intermolecular forces (i.e. dipole–dipole, London dispersion force, hydrogen bonding), since these bonds do not involve electron sharing."@en ;
                                            skos:prefLabel "StandaloneAtom"@en ;
                                            :OWLRL2DLAxioms "DisjointUnionOf: NeutralAtom, IonAtom" ;
                                            :elucidation "An atom that does not share electrons with other atoms."@en .
@@ -245,7 +245,7 @@ Note that the name of a compound may refer to the respective molecular entity or
                                            owl:disjointUnionOf ( :EMMO_21205421_5783_4d3e_81e5_10c5d894a88a
                                                                  :EMMO_df96cbb6_b5ee_4222_8eab_b3675df24bea
                                                                ) ;
-                                           rdfs:comment """A chemical entity comprises the two different ways to represents matter: as single recognizable particle entity (molecular entity) and as a composition of particle entities (substance).
+                                           :note """A chemical entity comprises the two different ways to represents matter: as single recognizable particle entity (molecular entity) and as a composition of particle entities (substance).
 
 This distinction is not well assessed in actual chemical nomenclature, in which an element name refers to both the pure elemental substance or the atom.
 
@@ -267,7 +267,7 @@ The class Material hosts the subclasses for which a substance can be identified 
 :EMMO_4f40def1_3cd7_4067_9596_541e9a5134cf rdf:type owl:Class ;
                                            rdfs:subClassOf :EMMO_a1083d0a_c1fb_471f_8e20_a98f881ad527 ,
                                                            :EMMO_abf7efbe_6b04_41b8_8326_4dd0f6be753e ;
-                                           rdfs:comment """The IUPAC Gold Book defines the a chemical element both as:
+                                           :note """The IUPAC Gold Book defines the a chemical element both as:
 - a species of atoms; all atoms with the same number of protons in the atomic nucleus
 -  a pure chemical substance composed of atoms with the same number of protons in the atomic nucleus
 
@@ -281,7 +281,7 @@ This qualifies a chemical element as a name and not a matter obejct that can sta
 ###  https://w3id.org/emmo#EMMO_643d99dd_fae6_4121_a76f_47f486a4480b
 :EMMO_643d99dd_fae6_4121_a76f_47f486a4480b rdf:type owl:Class ;
                                            rdfs:subClassOf :EMMO_abf7efbe_6b04_41b8_8326_4dd0f6be753e ;
-                                           rdfs:comment "A chemical numenclature should not be confused with the chemical formula." ;
+                                           :note "A chemical numenclature should not be confused with the chemical formula." ;
                                            skos:prefLabel "ChemicalNomenclature"@en ;
                                            :elucidation "A language object following a specific nomenclature rules for defining univocal names of chemical compounds." .
 
@@ -321,7 +321,7 @@ This qualifies a chemical element as a name and not a matter obejct that can sta
 ###  https://w3id.org/emmo#EMMO_8303a247_f9d9_4616_bdcd_f5cbd7b298e3
 :EMMO_8303a247_f9d9_4616_bdcd_f5cbd7b298e3 rdf:type owl:Class ;
                                            rdfs:subClassOf :EMMO_162ecc2d_c0ff_46bf_9c6d_f536e7e08cdb ;
-                                           rdfs:comment """A real bond between atoms is always something hybrid between covalent, metallic and ionic.
+                                           :note """A real bond between atoms is always something hybrid between covalent, metallic and ionic.
 
 In general, metallic and ionic bonds have atoms sharing electrons."""@en ,
                                                         "The bond types that are covered by this definition are the strong chemical bonds: covalent, metallic and ionic."@en ,
@@ -355,7 +355,7 @@ In general, metallic and ionic bonds have atoms sharing electrons."""@en ,
                                                              owl:onProperty :EMMO_b2282816_b7a3_44c6_b2cb_3feff1ceb7fe ;
                                                              owl:someValuesFrom :EMMO_4f40def1_3cd7_4067_9596_541e9a5134cf
                                                            ] ;
-                                           rdfs:comment "A chemical formula may also include other symbols such as parentheses, plus and minus signs, brackets" ;
+                                           :note "A chemical formula may also include other symbols such as parentheses, plus and minus signs, brackets" ;
                                            skos:prefLabel "ChemicalFormula"@en ;
                                            :elucidation "A symbolic construct that provides informations about the chemical proportions of the elements that constitute a chemical compound or a specific molecule." .
 
@@ -424,7 +424,7 @@ In general, metallic and ionic bonds have atoms sharing electrons."""@en ,
                                                                              )
                                                                ] ;
                                            rdfs:subClassOf :EMMO_abf7efbe_6b04_41b8_8326_4dd0f6be753e ;
-                                           rdfs:comment """Following nominalistic approach a species is simply a name that can point to an element name, a chemical formula or a chemical compound.
+                                           :note """Following nominalistic approach a species is simply a name that can point to an element name, a chemical formula or a chemical compound.
 
 So everything addressed by these classes of names can be calleded a chemical species.""" ,
                                                         """N2
@@ -472,7 +472,7 @@ Chemical species is the macroscopic equivalent of molecular entity and refers to
 ###  https://w3id.org/emmo#EMMO_db03061b_db31_4132_a47a_6a634846578b
 :EMMO_db03061b_db31_4132_a47a_6a634846578b rdf:type owl:Class ;
                                            rdfs:subClassOf :EMMO_2073b755_e816_4e52_8c42_748682ca2f3e ;
-                                           rdfs:comment "The ion_atom is the basic part of a pure ionic bonded compound i.e. without eclectron sharing,"@en ;
+                                           :note "The ion_atom is the basic part of a pure ionic bonded compound i.e. without eclectron sharing,"@en ;
                                            skos:prefLabel "IonAtom"@en ;
                                            :elucidation "A standalone atom with an unbalanced number of electrons with respect to its atomic number."@en .
 
@@ -480,7 +480,7 @@ Chemical species is the macroscopic equivalent of molecular entity and refers to
 ###  https://w3id.org/emmo#EMMO_df96cbb6_b5ee_4222_8eab_b3675df24bea
 :EMMO_df96cbb6_b5ee_4222_8eab_b3675df24bea rdf:type owl:Class ;
                                            rdfs:subClassOf :EMMO_bc37743c_37c4_4ec7_9d58_d1aae5567352 ;
-                                           rdfs:comment "A substance is always composed of more than one molecular entity. It lays in the continuum or mesoscopic domain." ;
+                                           :note "A substance is always composed of more than one molecular entity. It lays in the continuum or mesoscopic domain." ;
                                            skos:prefLabel "ChemicalSubstance"@en ;
                                            :elucidation "Matter of constant composition best characterized by the entities (molecules, formula units, atoms) it is composed of." ;
                                            :iupacReference "https://doi.org/10.1351/goldbook.C01039" .
