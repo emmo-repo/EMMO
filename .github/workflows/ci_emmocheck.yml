@@ -22,7 +22,10 @@ jobs:
       run: |
         pip install --upgrade pip
         #pip install EMMOntoPy
-        pip install git+https://github.com/emmo-repo/EMMOntoPy.git@master
+        # Pinned to the commit before EMMOntoPy #1056, whose new undeclared-property
+        # check crashes on blank-node subjects (the SWRL rules in EMMO).
+        # Go back to @master when this is fixed in EMMOntoPy.
+        pip install git+https://github.com/emmo-repo/EMMOntoPy.git@8d96e6f6
 
     - name: Check EMMO
       run: |

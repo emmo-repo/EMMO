@@ -134,13 +134,13 @@ Please create an issue if you have a public domain ontology that you think shoul
 | [Domain Ontology for Additive Manufacturing (DOAM)](https://github.com/emmo-repo/domain-doam)                             | https://w3id.org/emmo/domain/doam#                                |
 | [Domain Ontology for Concrete](https://github.com/emmo-repo/domain-concrete)                                              | https://w3id.org/emmo/domain/concrete#                            |
 | [Domain ontology for equivalent circuit models](https://github.com/emmo-repo/domain-equivalent-circuit-model)             | https://w3id.org/emmo/domain/equivalent-circuit-model#            |
-| [Domain Ontology for Microscopy (DOM)](https://github.com/emmo-repo/domain-microscopy)                                    | https://w3id.org/emmo/domain/microscopy#                          |
+| [Domain Ontology for Microscopy (MICRO)](https://github.com/emmo-repo/domain-microscopy)                                    | https://w3id.org/emmo/domain/microscopy#                          |
 | [Domain ontology for solid oxide fuel cells](https://github.com/emmo-repo/domain-sofc)                                    | https://w3id.org/emmo/domain/sofc#                                |
 | [Electrochemistry (ECHO)](https://github.com/emmo-repo/domain-electrochemistry)                                           | https://w3id.org/emmo/domain/electrochemistry#                    |
 | [General Process Ontology (GPO)](https://github.com/General-Process-Ontology/ontology)                                    | https://gpo.ontology.link/                                        |
 | [Magnetic Materials Ontology (MagMO)](https://emmo-repo.github.io/domain-magnetic-materials)                              | https://w3id.org/emmo/domain/magnetic-materials#                  |
 | [Manufacturing domain ontology (MaDO)](https://github.com/emmo-repo/domain-manufacturing)                                 | https://w3id.org/emmo/domain/manufacturing#                       |
-| [Microstructure Domain Ontology (MDO)](https://github.com/emmo-repo/domain-microstructure)                                | https://w3id.org/emmo/domain/microstructure#                      |
+| [Microstructure Domain Ontology (MICRO)](https://github.com/emmo-repo/domain-microstructure)                              | https://w3id.org/emmo/domain/microstructure#                      |
 | [Nanoindentation Ontology](https://github.com/emmo-repo/domain-nanoindentation)                                           | https://w3id.org/emmo/domain/nanoindentation#                     |
 | [Nuclear Energy Ontology (NEO)](https://github.com/emmo-repo/domain-neo)                                                  | https://w3id.org/emmo/domain/neo#                                 |
 | [Ontology for the Battery Value Chain (BVC)](https://github.com/Battery-Value-Chain-Ontology/ontology)                    | https://bvco.ontology.link/                                       |
